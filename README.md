@@ -70,6 +70,10 @@ The placeholder values were detected because they were always the maximum and we
 
 **Limitation:** the usage data does not include mobile data (GB), a key component of the plans, so the plan evaluation is based only on calls and messages.
 
+## 🏁 Conclusion
+
+ConnectaTel's plans are designed for far more usage than customers actually have, and the Premium plan shows no visible difference in use for more than twice the price. Adjusting the offer to real behavior, by reviewing what Premium includes and adding a lower-priced entry plan, can reduce churn risk among customers who feel they overpay and attract price-sensitive users.
+
 ## 📁 Files
 
 | File | Description |
